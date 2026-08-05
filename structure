@@ -1,0 +1,19 @@
+enterprise-rag-chatbot
+│
+├── app
+│   ├── api
+│   ├── services
+│   ├── models
+│   ├── utils
+│   ├── config.py
+│   └── main.py
+│
+├── data
+│
+├── vectorstore
+│
+├── tests
+│
+├── .env
+├── README.md
+└── requirements.txt
